@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070912">
+<title>إلى أجمل حكاية ❤️</title>
+<style>
+:root{--gold:#e8c778;--blue:#243baf;--ink:#070912;--muted:#b9b8c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#18245c 0,#0a0d1c 42%,#05060b 100%);color:#fff;font-family:Tahoma,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ffffff80 1px,transparent 1px);background-size:47px 47px;opacity:.13;z-index:-1}
+.wrap{width:min(920px,92%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 0;position:relative}
+.glow{position:absolute;width:250px;height:250px;border-radius:50%;background:#273dbb55;filter:blur(70px);top:18%;left:8%}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(38px,9vw,76px);line-height:1.25;margin:18px 0;background:linear-gradient(110deg,#fff4cf,#e8c778,#fff);-webkit-background-clip:text;color:transparent;text-shadow:0 0 35px #e8c77822}
+.hero p{max-width:600px;margin:0 auto;color:#d6d5df;font-size:17px;line-height:2}
+.btn{display:inline-block;margin-top:30px;padding:14px 28px;border:1px solid #e8c77899;border-radius:40px;color:#ffe7a8;text-decoration:none;background:#ffffff09;box-shadow:0 0 30px #e8c77818;transition:.25s}
+.btn:hover{transform:translateY(-3px);background:#e8c77818}
+section{padding:65px 0}.section-title{text-align:center;font-size:clamp(25px,5vw,38px);margin:0 0 12px;color:#f4dfaa}.sub{text-align:center;color:var(--muted);line-height:1.9;margin:0 auto 30px;max-width:650px}
+.letter{border:1px solid #d8bd7650;background:linear-gradient(145deg,#ffffff0c,#ffffff04);border-radius:24px;padding:clamp(22px,5vw,42px);line-height:2.2;color:#f1edf3;box-shadow:0 18px 60px #0006}
+.letter .sign{color:var(--gold);font-size:20px;margin-top:20px}
+.photo{width:100%;max-height:390px;object-fit:contain;background:#05060b;border-radius:20px;border:1px solid #ffffff22;display:block}
+.photo-wrap{max-width:760px;margin:25px auto}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#ffffff08;border:1px solid #ffffff1a;border-radius:20px;padding:12px;overflow:hidden}
+video{width:100%;display:block;border-radius:13px;background:#000;max-height:520px}
+.caption{color:#e9d9ae;padding:12px 5px 3px;font-size:14px}
+.promise{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.promise div{padding:18px;border-radius:16px;background:#17204a66;border:1px solid #9caeff25;line-height:1.9;color:#eee}
+footer{text-align:center;padding:55px 15px 70px;color:#aaa;font-size:13px;line-height:2}
+.heart{color:#f0c7d4;font-size:22px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2);text-shadow:0 0 20px #ff8eae}}
+@media(max-width:620px){.grid,.promise{grid-template-columns:1fr}.hero p{font-size:15px}.card{padding:9px}}
+
+.gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 35%,#1b2b70 0,#080b19 52%,#03040a 100%);transition:opacity .7s,visibility .7s}
+.gate.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.gate-box{width:min(440px,100%);text-align:center;padding:34px 25px;border:1px solid #e8c77866;border-radius:26px;background:#090d20d9;box-shadow:0 20px 80px #0009,0 0 45px #263da533}
+.gate-box h2{color:#f1d99d;font-size:30px;margin:12px 0}
+.gate-box p{color:#cbc9d5;line-height:1.9}
+.gate input{width:100%;margin-top:16px;padding:15px;border-radius:14px;border:1px solid #e8c77877;background:#ffffff0b;color:#fff;text-align:center;font-size:18px;outline:none}
+.gate .btn{cursor:pointer;font:inherit;width:100%}
+.error{min-height:24px;color:#ff9eae;font-size:13px;margin-top:10px}
+body.locked{overflow:hidden}
+
+</style>
+</head>
+<body class="locked">
+
+<div class="gate" id="gate">
+ <div class="gate-box">
+  <div class="eyebrow">A LITTLE SECRET FOR YOU</div>
+  <div class="heart">♥</div>
+  <h2>المفاجأة ليكي وبس</h2>
+  <p>في حكاية صغيرة مستنياكي…<br>بس الأول اكتبي كلمة السر اللي بينا ❤️</p>
+  <form id="unlockForm">
+   <input id="passwordInput" type="password" placeholder="كلمة السر" autocomplete="off" aria-label="كلمة السر">
+   <button class="btn" type="submit">افتحي عالمنا ✨</button>
+   <div class="error" id="errorMsg"></div>
+  </form>
+  <div style="color:#9c9aaa;font-size:11px;margin-top:12px">تلميح: GH + LOVE + 27</div>
+ </div>
+</div>
+
+<header class="hero">
+ <div class="glow"></div>
+ <div class="wrap">
+  <div class="eyebrow">A NEW CHAPTER • 2027</div>
+  <h1>سنة جديدة…<br>وإنتِ أجمل حكاياتي</h1>
+  <p>مش محتاج بداية سنة عشان أقولك إن وجودك فارق معايا… بس حبيت أخلي أول صفحات السنة دي تحمل اسمك ❤️</p>
+  <a class="btn" href="#letter">افتحي المفاجأة</a>
+ </div>
+</header>
+<main class="wrap">
+ <section id="letter">
+  <h2 class="section-title">من قلبي ليكي</h2>
+  <p class="sub">كلام يمكن ما يكفيش يوصف مكانتك، بس هو بداية حلوة لسنة أتمنى تكون مليانة بينا.</p>
+  <div class="letter">
+   مع بداية سنة جديدة، حابب أقولك إنك مش مجرد شخص في حياتي… إنتِ من أحلى الحاجات اللي حصلتلي.
+   <br>بتمنى السنة دي تضحكلك قد ما وجودك بيخلّي أيامي أحلى، وتحققي فيها كل اللي نفسك فيه، وما تشوفيش زعل ولا وجع.
+   <br>ولو ليا أمنية واحدة للسنة الجديدة، فهي إننا نفضل قريبين من بعض، نضحك على تفاصيلنا الصغيرة، ونعدّي أي يوم صعب وإحنا سند لبعض.
+   <br>مش بوعدك إن كل الأيام هتبقى مثالية، بس أوعدك إني أفضّل أختارك، وأقدّر وجودك، وأحاول أخليكي مبسوطة على قد ما أقدر.
+   <br>كل سنة وإنتِ حبيبتي، وسبب من أسباب ابتسامتي… ويا رب تكون دي سنة حلوة لينا، وبداية لحكايات أجمل كتير.
+   <div class="sign">بحبك… والسنة دي كمان إنتِ اختياري ❤️</div>
+  </div>
+ </section>
+ <section>
+  <h2 class="section-title">لحظات تستاهل تتعاد</h2>
+  <p class="sub">كل فيديو من دول حكاية صغيرة… شغّليهم وعيشي اللحظة من جديد.</p>
+  <div class="grid">
+   <div class="card"><video controls playsinline preload="metadata" src="assets/memory-1.mp4"></video><div class="caption">ذكرى رقم ١ ✨</div></div>
+   <div class="card"><video controls playsinline preload="metadata" src="assets/memory-2.mp4"></video><div class="caption">ذكرى رقم ٢ 💙</div></div>
+   <div class="card"><video controls playsinline preload="metadata" src="assets/memory-3.mp4"></video><div class="caption">ذكرى رقم ٣ 🌙</div></div>
+   <div class="card"><video controls playsinline preload="metadata" src="assets/memory-4.mp4"></video><div class="caption">ذكرى رقم ٤ ❤️</div></div>
+  </div>
+ </section>
+ <section>
+  <h2 class="section-title">وعودي ليكي في 2027</h2>
+  <p class="sub">مش وعود كبيرة وخلاص… دي حاجات نفسي أعيشها معاكي.</p>
+  <div class="promise">
+   <div>♡ أسمعك وأفهمك، حتى في الأيام اللي مش عارفة تعبّري فيها.</div>
+   <div>♡ أفضل أفرح لنجاحك وأشجعك على كل حلم نفسك توصليله.</div>
+   <div>♡ نخلي بينا مساحة للضحك والهزار والذكريات الحلوة.</div>
+   <div>♡ لما الدنيا تتقل، نفتكر إننا في نفس الفريق.</div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="heart">♥</div>
+ <div>أحلى بداية لأي حكاية… إنك تكوني فيها.</div>
+ <div style="color:#e8c778;margin-top:12px">TO BE CONTINUED… 2027</div>
+</footer>
+
+<script>
+(function(){
+ const correct = "GHLOVE27";
+ const gate = document.getElementById("gate");
+ const form = document.getElementById("unlockForm");
+ const input = document.getElementById("passwordInput");
+ const error = document.getElementById("errorMsg");
+ form.addEventListener("submit", function(e){
+   e.preventDefault();
+   if(input.value.trim().toUpperCase() === correct){
+     gate.classList.add("hidden");
+     document.body.classList.remove("locked");
+     error.textContent = "";
+   } else {
+     error.textContent = "مش دي كلمة السر… جربي تاني يا قمر ❤️";
+     input.value = "";
+     input.focus();
+   }
+ });
+})();
+</script>
+
+</body></html>
